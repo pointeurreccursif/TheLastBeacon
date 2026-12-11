@@ -19,7 +19,7 @@ Le défi repose sur le moment choisi pour agir.
 - Five Nights at Freddy's : énergie limitée → régénération quand la lumière est éteinte (alternance intervention/attente). Surveillance par caméras → menaces regroupées dans une vue du dessus (anticipation des trajectoires, priorisation). Progression par nuit → nouveaux types de menaces et conditions sans nouvelles commandes. Sentiment d'impuissance → rotation automatique imposée : attendre le bon moment.
 
 ## Boucle OCR
-Activer la lumière au bon moment → Guider les navires au port → Huile pour le phare → (recommence)
+Objectif : sauver les navires (les guider au port) → Challenge : figer le faisceau au bon moment avec une huile limitée (vent, récifs, créatures) → Récompense : +25 d’huile par navire sauvé, et une amélioration du phare à l’aube → (recommence)
 
 ## Progression
 5 nuits ; chaque nuit ajoute une seule nouvelle contrainte.
