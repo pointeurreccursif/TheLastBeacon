@@ -1,0 +1,25 @@
+# Unreal generated folders
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Packaged/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE / build files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.sdf
+
+# Local build logs
+*.log
+
+# Original Meshy GLBs (already imported in Content/)
+Design/Meshy/*.glb
+TheLastBeacon-Windows.zip
